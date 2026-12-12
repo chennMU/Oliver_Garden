@@ -1,6 +1,6 @@
 ---
-
-## title: 我的数字花园
+title: "我的数字花园"
+---
 
 # 🌱 Welcome to My Digital Garden
 
@@ -12,11 +12,11 @@
 
 ## 📚 知识分类
 
-* [[Literature/index|文学与阅读]]
-* [[English/index|英语学习]]
-* [[Computer-Science/index|计算机科学]]
-* [[AI/index|人工智能]]
-* [[Thinking/index|个人思考]]
+- 文学与阅读
+- 英语学习
+- 计算机科学
+- 人工智能
+- 个人思考
 
 ## ✨ About Me
 
