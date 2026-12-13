@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/Week_notes/Valve.md",
+                "file": "content/index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Valve"
+              "title": "index"
             }
           }
         ]
@@ -188,12 +188,13 @@
       "bases:新建数据库": false
     }
   },
-  "active": "d6ca9353791e94ec",
+  "active": "a984ce13f6730d86",
   "lastOpenFiles": [
-    "content/Week_notes/Valve_work.mp4",
+    "content/Literature/Emerson_Nature.md",
     "content/Week_notes/Valve.md",
-    "未命名.md",
+    "content/Week_notes/Valve_work.mp4",
     "content/index.md",
+    "未命名.md",
     "file:D:/MyDigitalGarden/Oliver_Garden/content/Literature/Emerson_Nature.md",
     "未命名",
     "file:D:/MyDigitalGarden/Oliver_Garden/content/index.md",
