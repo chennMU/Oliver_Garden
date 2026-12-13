@@ -1,5 +1,5 @@
 extends: default
 configuration:
   pageTitle: "我的数字花园 🌱"
-  baseUrl: "Lanyue.github.io"
+  baseUrl: "chennMU.github.io/Oliver_Garden"
   locale: zh-CN
